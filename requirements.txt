@@ -1,0 +1,12 @@
+customtkinter
+psutil
+matplotlib
+requests
+SpeechRecognition
+pyttsx3
+sounddevice
+pywin32
+pillow
+pyinstaller
+rapidfuzz
+winotify
