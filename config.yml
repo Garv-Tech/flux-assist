@@ -2,14 +2,14 @@ blank_issues_enabled: false
 
 contact_links:
   - name: Ask a Question / Start a Discussion
-    url: https://github.com/YOUR_USERNAME/flux-assist/discussions
+    url: https://github.com/Garv-Tech/flux-assist/discussions
     about: >
       Not sure if something is a bug? Have an idea you want to talk through
       before filing a feature request? Start a discussion — it's the right
       place for open-ended questions and early-stage ideas.
 
   - name: Read the Documentation
-    url: https://github.com/YOUR_USERNAME/flux-assist/wiki
+    url: https://github.com/Garv-Tech/flux-assist/wiki
     about: >
       Check the project wiki for guides, architecture notes,
       and answers to common setup questions.
