@@ -1,33 +1,5 @@
-<!---------------------------------------------------------------------------->
-<!--                        FLUX ASSIST — README.md                         -->
-<!--               Replace all placeholder images before publishing.        -->
-<!--               Search for YOUR_USERNAME and replace throughout.         -->
-<!---------------------------------------------------------------------------->
-
-<div align="center">
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--  BANNER — Replace with your actual banner image                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!-- <img src="assets/branding/banner.png" alt="Flux Assist" width="100%"> -->
-
 <img
-  src="https://via.placeholder.com/1200x300/0d1117/4f9cf9?text=+[+BANNER+HERE+]+"
-  alt="Flux Assist — Banner"
-  width="100%"
-  style="border-radius: 8px;"
-/>
-
-<br/>
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--  LOGO — Replace with your actual logo                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!-- <img src="assets/branding/flux_assist_logo.png" width="100" alt="Flux Assist"> -->
-
-<img
-  src="https://via.placeholder.com/100x100/0d1117/4f9cf9?text=FA"
+  src="assets/branding/flux_assist_logo.png"
   alt="Flux Assist Logo"
   width="100"
 />
@@ -52,11 +24,11 @@
 <br/>
 
 <!-- Social Badges -->
-[![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME/flux-assist?style=flat-square&color=facc15&label=%E2%AD%90%20Stars)](https://github.com/YOUR_USERNAME/flux-assist/stargazers)&nbsp;
-[![GitHub Forks](https://img.shields.io/github/forks/YOUR_USERNAME/flux-assist?style=flat-square&color=8b5cf6&label=Forks)](https://github.com/YOUR_USERNAME/flux-assist/network/members)&nbsp;
-[![Open Issues](https://img.shields.io/github/issues/YOUR_USERNAME/flux-assist?style=flat-square&color=ef4444&label=Open%20Issues)](https://github.com/YOUR_USERNAME/flux-assist/issues)&nbsp;
-[![Last Commit](https://img.shields.io/github/last-commit/YOUR_USERNAME/flux-assist?style=flat-square&color=22c55e&label=Last%20Commit)](https://github.com/YOUR_USERNAME/flux-assist/commits/main)&nbsp;
-[![Repo Size](https://img.shields.io/github/repo-size/YOUR_USERNAME/flux-assist?style=flat-square&label=Size)](https://github.com/YOUR_USERNAME/flux-assist)
+[![GitHub Stars](https://img.shields.io/github/stars/Garv-Tech/flux-assist?style=flat-square&color=facc15&label=%E2%AD%90%20Stars)](https://github.com/Garv-Tech/flux-assist/stargazers)&nbsp;
+[![GitHub Forks](https://img.shields.io/github/forks/Garv-Tech/flux-assist?style=flat-square&color=8b5cf6&label=Forks)](https://github.com/Garv-Tech/flux-assist/network/members)&nbsp;
+[![Open Issues](https://img.shields.io/github/issues/Garv-Tech/flux-assist?style=flat-square&color=ef4444&label=Open%20Issues)](https://github.com/Garv-Tech/flux-assist/issues)&nbsp;
+[![Last Commit](https://img.shields.io/github/last-commit/Garv-Tech/flux-assist?style=flat-square&color=22c55e&label=Last%20Commit)](https://github.com/Garv-Tech/flux-assist/commits/main)&nbsp;
+[![Repo Size](https://img.shields.io/github/repo-size/Garv-Tech/flux-assist?style=flat-square&label=Size)](https://github.com/Garv-Tech/flux-assist)
 
 <br/>
 <br/>
@@ -549,7 +521,7 @@ A working microphone is required only if you intend to use voice input in the As
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/flux-assist.git
+git clone https://github.com/Garv-Tech/flux-assist.git
 cd flux-assist
 ```
 
@@ -661,7 +633,7 @@ The roadmap below reflects genuine development intention — not aspirational ma
 
 <br/>
 
-> If a specific item on this roadmap matters to you — or you think something important is missing — [open a Discussion](https://github.com/YOUR_USERNAME/flux-assist/discussions). Roadmap priorities are genuinely shaped by community input.
+> If a specific item on this roadmap matters to you — or you think something important is missing — [open a Discussion](https://github.com/Garv-Tech/flux-assist/discussions). Roadmap priorities are genuinely shaped by community input.
 
 <br/>
 
@@ -728,7 +700,7 @@ Read the [Architecture](#-architecture) section. Understand which layer your cha
 | A background process or OS-level integration | `services/` |
 | Icons, branding, or static assets | `assets/` |
 
-If you're unsure where a change belongs, open a [Discussion](https://github.com/YOUR_USERNAME/flux-assist/discussions) before writing code. A short conversation up front is more efficient than restructuring a PR after the fact.
+If you're unsure where a change belongs, open a [Discussion](https://github.com/Garv-Tech/flux-assist/discussions) before writing code. A short conversation up front is more efficient than restructuring a PR after the fact.
 
 <br/>
 
@@ -737,7 +709,7 @@ If you're unsure where a change belongs, open a [Discussion](https://github.com/
 **1. Fork the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/flux-assist.git
+git clone https://github.com/Garv-Tech/flux-assist.git
 cd flux-assist
 ```
 
@@ -791,9 +763,9 @@ Fill in the PR template. A clear, concise description of what changed and why is
 
 ### First-Time Contributors
 
-Issues tagged [`good first issue`](https://github.com/YOUR_USERNAME/flux-assist/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are specifically selected to be approachable without deep familiarity with the codebase. They are real tasks — not busywork — scoped so that a new contributor can make a meaningful change and see it land.
+Issues tagged [`good first issue`](https://github.com/Garv-Tech/flux-assist/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are specifically selected to be approachable without deep familiarity with the codebase. They are real tasks — not busywork — scoped so that a new contributor can make a meaningful change and see it land.
 
-If you want to contribute but aren't sure where to begin, open a [Discussion](https://github.com/YOUR_USERNAME/flux-assist/discussions) and describe what interests you. The maintainers are happy to point you toward something concrete.
+If you want to contribute but aren't sure where to begin, open a [Discussion](https://github.com/Garv-Tech/flux-assist/discussions) and describe what interests you. The maintainers are happy to point you toward something concrete.
 
 <br/>
 
@@ -934,7 +906,7 @@ If you have experience with NLP or language model integration and want to improv
 Before opening an issue, please:
 
 1. Check `data/errors.log` for relevant output
-2. Search [open issues](https://github.com/YOUR_USERNAME/flux-assist/issues) — the problem may already be documented or resolved
+2. Search [open issues](https://github.com/Garv-Tech/flux-assist/issues) — the problem may already be documented or resolved
 3. Confirm you are running Python 3.10+ on Windows 10 or 11
 
 When filing a report, please include:
@@ -948,9 +920,9 @@ When filing a report, please include:
 
 <div align="center">
 
-[Open a Bug Report](https://github.com/YOUR_USERNAME/flux-assist/issues/new?template=bug_report.md) &nbsp;&nbsp;·&nbsp;&nbsp;
-[Request a Feature](https://github.com/YOUR_USERNAME/flux-assist/issues/new?template=feature_request.md) &nbsp;&nbsp;·&nbsp;&nbsp;
-[Start a Discussion](https://github.com/YOUR_USERNAME/flux-assist/discussions)
+[Open a Bug Report](https://github.com/Garv-Tech/flux-assist/issues/new?template=bug_report.md) &nbsp;&nbsp;·&nbsp;&nbsp;
+[Request a Feature](https://github.com/Garv-Tech/flux-assist/issues/new?template=feature_request.md) &nbsp;&nbsp;·&nbsp;&nbsp;
+[Start a Discussion](https://github.com/Garv-Tech/flux-assist/discussions)
 
 </div>
 
@@ -1013,9 +985,9 @@ All files are plain JSON or plain text. You can open, edit, back up, or delete t
 <summary><strong>&nbsp;Can I contribute as a first-time open-source contributor?</strong></summary>
 <br/>
 
-Yes, and you're genuinely welcome here. Issues marked [`good first issue`](https://github.com/YOUR_USERNAME/flux-assist/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are scoped specifically for contributors who are new to the codebase or to open-source contribution in general. They are real, meaningful tasks — not busywork.
+Yes, and you're genuinely welcome here. Issues marked [`good first issue`](https://github.com/Garv-Tech/flux-assist/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are scoped specifically for contributors who are new to the codebase or to open-source contribution in general. They are real, meaningful tasks — not busywork.
 
-If you want guidance before picking something up, open a [Discussion](https://github.com/YOUR_USERNAME/flux-assist/discussions). The maintainers will point you toward something concrete.
+If you want guidance before picking something up, open a [Discussion](https://github.com/Garv-Tech/flux-assist/discussions). The maintainers will point you toward something concrete.
 
 <br/>
 </details>
@@ -1024,7 +996,7 @@ If you want guidance before picking something up, open a [Discussion](https://gi
 <summary><strong>&nbsp;Is the project actively maintained?</strong></summary>
 <br/>
 
-Yes. See the [commit history](https://github.com/YOUR_USERNAME/flux-assist/commits/main) and the [Development Status](#-development-status) table for an up-to-date picture of progress.
+Yes. See the [commit history](https://github.com/Garv-Tech/flux-assist/commits/main) and the [Development Status](#-development-status) table for an up-to-date picture of progress.
 
 <br/>
 </details>
@@ -1121,10 +1093,10 @@ See the [LICENSE](LICENSE) file for the full terms.
 
 <br/>
 
-[Report a Bug](https://github.com/YOUR_USERNAME/flux-assist/issues/new?template=bug_report.md) &nbsp;·&nbsp;
-[Request a Feature](https://github.com/YOUR_USERNAME/flux-assist/issues/new?template=feature_request.md) &nbsp;·&nbsp;
-[Start a Discussion](https://github.com/YOUR_USERNAME/flux-assist/discussions) &nbsp;·&nbsp;
-[Read the Wiki](https://github.com/YOUR_USERNAME/flux-assist/wiki)
+[Report a Bug](https://github.com/Garv-Tech/flux-assist/issues/new?template=bug_report.md) &nbsp;·&nbsp;
+[Request a Feature](https://github.com/Garv-Tech/flux-assist/issues/new?template=feature_request.md) &nbsp;·&nbsp;
+[Start a Discussion](https://github.com/Garv-Tech/flux-assist/discussions) &nbsp;·&nbsp;
+[Read the Wiki](https://github.com/Garv-Tech/flux-assist/wiki)
 
 <br/>
 <br/>
